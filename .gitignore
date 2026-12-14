@@ -1,0 +1,30 @@
+# Entornos virtuales
+.venv/
+venv/
+*.venv/
+
+# Archivos descargados por el scraper
+descargas/
+scraper_ciudad_saber/resultados/
+
+# Archivos temporales y compilados de Python
+__pycache__/
+tempCodeRunnerFile.py
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Archivos del editor y del sistema
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Entorno y registros locales
+.env
+.env.*
+*.log
+
+
